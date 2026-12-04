@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — OLX Notifier UA</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+           max-width: 760px; margin: 40px auto; padding: 0 20px;
+           line-height: 1.6; color: #222; }
+    h1 { font-size: 1.6em; }
+    h2 { font-size: 1.2em; margin-top: 1.8em; }
+    code { background: #f3f3f3; padding: 1px 5px; border-radius: 4px; }
+    .updated { color: #666; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — OLX Notifier UA</h1>
+  <p class="updated">Last updated: 2026-12-05</p>
+
+  <p>
+    <strong>OLX Notifier UA</strong> is a browser extension that notifies the user
+    about new unread messages in their own OLX account (olx.ua).
+  </p>
+
+  <h2>What data is processed</h2>
+  <ul>
+    <li><strong>OLX session tokens</strong> (access_token, refresh_token, expiry) —
+        read from the user's OLX session and stored locally in
+        <code>chrome.storage.local</code> on the user's device.</li>
+    <li><strong>Unread message counter</strong> — the number of unread messages
+        returned by the OLX chat API, stored locally to avoid duplicate notifications.</li>
+  </ul>
+
+  <h2>What data is NOT collected</h2>
+  <ul>
+    <li>No personal information (name, email, address, phone).</li>
+    <li>No message content — only the unread count is read, not the messages themselves.</li>
+    <li>No location data, no browsing history, no analytics, no tracking.</li>
+    <li>No data is transmitted to the developer or any third party.</li>
+  </ul>
+
+  <h2>How data is used</h2>
+  <p>
+    Session tokens and the unread counter are used solely to check for new
+    messages in the user's own OLX account in the background and to display
+    a notification, badge counter, and notification sound.
+  </p>
+
+  <h2>Where data is stored</h2>
+  <p>
+    All data is stored locally on the user's device via
+    <code>chrome.storage.local</code>. It never leaves the user's browser
+    except as requests to OLX servers (<code>api.chat.olx.ua</code>,
+    <code>auth.olx.ua</code>, <code>www.olx.ua</code>) made on behalf of
+    the user with their own session.
+  </p>
+
+  <h2>Third parties</h2>
+  <p>
+    The extension communicates only with OLX servers
+    (<code>api.chat.olx.ua</code>, <code>auth.olx.ua</code>,
+    <code>www.olx.ua</code>) on behalf of the user. No data is shared with
+    any other third party.
+  </p>
+
+  <h2>Data retention and deletion</h2>
+  <p>
+    Stored data can be removed at any time by uninstalling the extension or by
+    clearing the extension's storage in the browser settings.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    Any changes will be published on this page with an updated date.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For questions about this policy, contact:
+    <a href="mailto:ваш-email@example.com">ваш-email@example.com</a>
+  </p>
+</body>
+</html>
